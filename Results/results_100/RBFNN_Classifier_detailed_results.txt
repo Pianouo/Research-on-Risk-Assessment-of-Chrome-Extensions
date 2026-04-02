@@ -1,0 +1,29 @@
+RBFNN_Classifier Detailed Results
+============================================================
+Training Set Size: 80
+Testing Set Size: 20
+Training Accuracy: 0.9000 (90.00%)
+Testing Accuracy: 0.9500 (95.00%)
+
+Classification Report:
+              precision    recall  f1-score   support
+
+     Class 0       1.00      0.50      0.67         2
+     Class 1       0.91      1.00      0.95        10
+     Class 2       1.00      1.00      1.00         8
+
+    accuracy                           0.95        20
+   macro avg       0.97      0.83      0.87        20
+weighted avg       0.95      0.95      0.94        20
+
+Confusion Matrix:
+[[ 1  1  0]
+ [ 0 10  0]
+ [ 0  0  8]]
+
+Confusion Matrix (Formatted):
+       Predicted
+True    0   1   2
+  0     1  1  0
+  1     0  10  0
+  2     0  0  8

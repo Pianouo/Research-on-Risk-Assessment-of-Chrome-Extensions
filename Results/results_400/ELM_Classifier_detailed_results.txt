@@ -1,0 +1,20 @@
+ELM_Classifier Detailed Results
+============================================================
+Training Set Size: 320
+Testing Set Size: 80
+Training Accuracy: 1.0000
+Testing Accuracy: 0.9750
+
+Classification Report:
+              precision    recall  f1-score   support
+
+     Class 0       1.00      0.95      0.98        44
+     Class 1       0.95      1.00      0.97        36
+
+    accuracy                           0.97        80
+   macro avg       0.97      0.98      0.97        80
+weighted avg       0.98      0.97      0.98        80
+
+Confusion Matrix:
+[[42  2]
+ [ 0 36]]

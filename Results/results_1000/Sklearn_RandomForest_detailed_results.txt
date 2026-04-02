@@ -1,0 +1,22 @@
+Sklearn_RandomForest Detailed Results
+============================================================
+Training Set Size: 800
+Testing Set Size: 200
+Training Accuracy: 1.0000
+Testing Accuracy: 0.9900
+
+Classification Report:
+              precision    recall  f1-score   support
+
+     Class 0       1.00      0.83      0.91         6
+     Class 1       0.99      0.99      0.99       129
+     Class 2       0.98      1.00      0.99        65
+
+    accuracy                           0.99       200
+   macro avg       0.99      0.94      0.96       200
+weighted avg       0.99      0.99      0.99       200
+
+Confusion Matrix:
+[[  5   1   0]
+ [  0 128   1]
+ [  0   0  65]]

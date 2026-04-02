@@ -1,0 +1,22 @@
+Sklearn_LogisticRegression Detailed Results
+============================================================
+Training Set Size: 160
+Testing Set Size: 40
+Training Accuracy: 0.9938
+Testing Accuracy: 1.0000
+
+Classification Report:
+              precision    recall  f1-score   support
+
+     Class 0       0.00      0.00      0.00         0
+     Class 1       1.00      1.00      1.00        26
+     Class 2       1.00      1.00      1.00        14
+
+    accuracy                           1.00        40
+   macro avg       0.67      0.67      0.67        40
+weighted avg       1.00      1.00      1.00        40
+
+Confusion Matrix:
+[[ 0  0  0]
+ [ 0 26  0]
+ [ 0  0 14]]

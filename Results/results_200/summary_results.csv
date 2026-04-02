@@ -1,0 +1,8 @@
+Model,Training Accuracy,Testing Accuracy,Training Error,Testing Error
+BPNN_Classifier,0.99375,1.0,0.006249999999999978,0.0
+ELM_Classifier,0.99375,1.0,0.006249999999999978,0.0
+RBFNN_Classifier,0.99375,1.0,0.006249999999999978,0.0
+Sklearn_LogisticRegression,0.99375,1.0,0.006249999999999978,0.0
+Sklearn_MLPClassifier,0.99375,1.0,0.006249999999999978,0.0
+Sklearn_RandomForest,1.0,1.0,0.0,0.0
+Sklearn_SVM,0.99375,1.0,0.006249999999999978,0.0
